@@ -1,7 +1,7 @@
 ## Sarah Callahan Knapp 
 <a href= https://www.linkedin.com/in/sarah-knapp-b031a727a/><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-As a Senior at the University of North Carolina at Chapel Hill, majoring in Statistics and Data Analytics with double minors in Data Science and Neuroscience, I am deeply passionate about the power of data analysis and visualization to drive informed decision-making.
+As an M.S. in Applied Statistics candidate at DePaul University, I am deeply passionate about the power of data analysis and visualization to drive informed decision-making.
 
 
 ## Objective
