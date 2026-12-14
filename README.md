@@ -1,12 +1,7 @@
 ## Sarah Callahan Knapp 
 <a href= https://www.linkedin.com/in/sarah-knapp-b031a727a/><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-As an M.S. in Applied Statistics candidate at DePaul University, I am deeply passionate about the power of data analysis and visualization to drive informed decision-making.
-
-
-## Objective
-
-My love of numbers has led me to develop a passion for data analytics, and I am now eager to transition into this field, specifically aiming to use data-driven insights to answer complex questions. 
+Applied Statistics M.S. candidate and analytics team manager experienced in predictive modeling, statistical analysis, data visualization, and database development. Skilled in R, Python, SQL, and translating complex datasets into actionable decisions.
 
 ## Certifications
 
@@ -25,6 +20,8 @@ My love of numbers has led me to develop a passion for data analytics, and I am 
 - [Do experiential, positional, and situational factors impact playing styles and performance on Amen’s Corner, and does this in turn have a disproportionate impact on the Masters outcome?](https://github.com/scknapp22/Amen-Corner)
 - [Intensification of Relative Humidity and Its Impacts on Plant Respiration](https://github.com/scknapp22/Intensification-of-Relative-Humidity-and-Its-Impacts-on-Plant-Respiration/blob/main/README.md)
 - [Shark Tank: What Makes A Deal?](https://github.com/scknapp22/Shark-Tank-What-Makes-A-Deal-An-Analysis-of-Television-s-Most-Influential-Business-Reality-Show)
+- [Intensification of Relative Humidity and Its Impacts on Plant Respiration](https://github.com/user-attachments/files/36338979/Research.Project.Paper.1.pdf)
+
 
 
 
